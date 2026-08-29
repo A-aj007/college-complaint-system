@@ -1,0 +1,30 @@
+{
+  "name": "college-complaint-management-system",
+  "version": "1.0.0",
+  "description": "Full-Stack College Complaint Management System with Role-Based Access Control",
+  "main": "server/src/server.js",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "keywords": [
+    "college",
+    "complaints",
+    "management",
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "tailwind"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
