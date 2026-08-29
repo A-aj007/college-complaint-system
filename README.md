@@ -1,8 +1,36 @@
-# 1. Project Name
-
 # 🏛️ CampusPulse — College Complaint Management System
 
 > A modern, full-stack college facility complaint management and resolution platform with real-time tracking, role-based workflows, interactive messenger communication, and feedback rating.
+
+---
+
+### 🌐 Live Deployment & Links
+
+| Service | Platform | Live URL |
+|---|:---:|---|
+| **Frontend Web App** | ⚡ **Vercel** | [https://college-complaint-system-seven.vercel.app](https://college-complaint-system-seven.vercel.app) |
+| **Backend REST API** | 🚀 **Render** | [https://college-complaint-api-fbm4.onrender.com](https://college-complaint-api-fbm4.onrender.com) |
+| **API Health Check** | 🩺 **Live** | [https://college-complaint-api-fbm4.onrender.com/api/health](https://college-complaint-api-fbm4.onrender.com/api/health) |
+| **Database** | 🍃 **MongoDB Atlas** | Cloud Cluster (`cluster0.ke2bbsu.mongodb.net`) |
+| **Source Code** | 🐙 **GitHub** | [https://github.com/A-aj007/college-complaint-system](https://github.com/A-aj007/college-complaint-system) |
+
+---
+
+### 🛠️ Technology Stack at a Glance
+
+| Layer | Technologies & Frameworks |
+|---|---|
+| **Frontend** | React 18, Vite, Tailwind CSS, React Router v6, Zustand, Lucide React, Axios, Canvas Confetti |
+| **Backend** | Node.js (ES Modules), Express.js, Socket.IO, Multer, Helmet, CORS, express-validator |
+| **Database** | MongoDB Atlas Cloud Database, Mongoose ODM |
+| **Authentication** | JSON Web Tokens (JWT), bcryptjs password hashing |
+| **Deployment** | Vercel (Frontend SPA), Render (Backend API), MongoDB Atlas (Cloud Database) |
+
+---
+
+# 1. Project Name
+
+# 🏛️ CampusPulse — College Complaint Management System
 
 ---
 
@@ -69,7 +97,7 @@ In educational institutions, managing facility maintenance (classrooms, Wi-Fi, l
 | **State Management** | Zustand | Lightweight, reactive client stores for Auth, Complaints, and Notifications |
 | **HTTP Client** | Axios | Configured with JWT request and response interceptors |
 | **Backend** | Node.js (ES Modules), Express.js | Modular MVC REST API server architecture |
-| **Database** | MongoDB & Mongoose ODM | Cloud-hosted MongoDB Atlas document database |
+| **Database** | MongoDB Atlas & Mongoose ODM | Cloud-hosted document database |
 | **Real-Time Engine** | Socket.IO | Bi-directional WebSocket channels for instant updates |
 | **File Handling** | Multer | Secure server-side disk storage and file type validation |
 | **Security** | Helmet, CORS, express-validator, express-rate-limit, bcryptjs | Industry-standard API hardening and password hashing |
@@ -116,11 +144,9 @@ Follow these steps to run the application locally on your computer:
 
 ### 2. Clone and Install Dependencies
 
-Clone the repository and install all root, backend, and frontend packages with one command:
-
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/college-complaint-system.git
+git clone https://github.com/A-aj007/college-complaint-system.git
 cd "college-complaint-system"
 
 # Install all dependencies across root, server, and client
@@ -131,7 +157,7 @@ npm run install:all
 
 ### 3. Configure Environment Variables
 
-Create `.env` files in both `server/` and `client/` directories based on the examples:
+Create `.env` files in both `server/` and `client/` directories:
 
 ```bash
 # Backend configuration
@@ -140,8 +166,6 @@ cp server/.env.example server/.env
 # Frontend configuration
 cp client/.env.example client/.env
 ```
-
-*(See Section 9 below for required environment variable names).*
 
 ---
 
@@ -186,7 +210,7 @@ npm run dev
 | `MONGO_URI` | Yes | MongoDB Atlas or local MongoDB connection string | `mongodb+srv://<user>:<password>@cluster0.xxx.mongodb.net/college_complaint_system` |
 | `JWT_SECRET` | Yes | Secret key used for signing and verifying JWT tokens | `your_super_secret_jwt_key` |
 | `JWT_EXPIRES_IN` | Yes | Token validity duration | `7d` |
-| `CLIENT_URL` | Yes | Allowed frontend origin URL(s) for CORS and Socket.IO | `http://localhost:5173,https://your-app.vercel.app` |
+| `CLIENT_URL` | Yes | Allowed frontend origin URL(s) for CORS and Socket.IO | `https://college-complaint-system-seven.vercel.app,http://localhost:5173` |
 | `MAX_FILE_SIZE` | Yes | Maximum file upload size in bytes | `5242880` (5MB) |
 | `UPLOAD_PATH` | Yes | Relative folder for storing uploaded attachments | `uploads/` |
 
@@ -196,8 +220,8 @@ npm run dev
 
 | Variable Name | Required | Description | Example / Default |
 |---|:---:|---|---|
-| `VITE_API_URL` | Yes | Backend REST API base URL | `/api` (local proxy) or `https://your-backend.onrender.com/api` |
-| `VITE_SOCKET_URL` | Yes | Socket.IO server base URL for real-time connection | `http://localhost:5001` or `https://your-backend.onrender.com` |
+| `VITE_API_URL` | Yes | Backend REST API base URL | `https://college-complaint-api-fbm4.onrender.com/api` |
+| `VITE_SOCKET_URL` | Yes | Socket.IO server base URL for real-time connection | `https://college-complaint-api-fbm4.onrender.com` |
 
 ---
 
