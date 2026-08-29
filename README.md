@@ -92,7 +92,7 @@ In educational institutions, managing facility maintenance (classrooms, Wi-Fi, l
 
 # 6. Live Demo
 
-- 🌐 **Frontend (Vercel):** [https://college-complaint-system.vercel.app](https://college-complaint-system.vercel.app) *(Replace with your deployed Vercel URL)*
+- 🌐 **Frontend Application (Vercel):** [https://college-complaint-system-seven.vercel.app](https://college-complaint-system-seven.vercel.app)
 
 ---
 
