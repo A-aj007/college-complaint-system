@@ -17,10 +17,10 @@ const httpServer = http.createServer(app);
 // Initialize Socket.IO
 initSocket(httpServer);
 
-httpServer.listen(PORT, () => {
+httpServer.listen(PORT, '0.0.0.0', () => {
   console.log(`====================================================`);
   console.log(`🚀 Complaint System Server running in ${process.env.NODE_ENV || 'development'} mode`);
-  console.log(`📡 URL: http://localhost:${PORT}`);
+  console.log(`📡 URL: http://0.0.0.0:${PORT}`);
   console.log(`💬 Socket.IO initialized for real-time updates`);
   console.log(`====================================================`);
 });
