@@ -70,6 +70,24 @@ app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 const uploadDir = path.resolve('uploads');
 app.use('/uploads', express.static(uploadDir));
 
+// Root endpoint
+app.get('/', (req, res) => {
+  res.status(200).json({
+    name: 'CampusPulse - College Complaint Management System API',
+    status: 'online',
+    version: '1.0.0',
+    healthCheck: '/api/health',
+    endpoints: {
+      auth: '/api/auth',
+      complaints: '/api/complaints',
+      departments: '/api/departments',
+      staff: '/api/staff',
+      dashboard: '/api/dashboard',
+      notifications: '/api/notifications',
+    },
+  });
+});
+
 // Health check endpoint
 app.get('/api/health', (req, res) => {
   res.status(200).json({
